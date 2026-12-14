@@ -20,15 +20,4 @@
 - **Digital Marketing & Productivity:** Meta Ads, Social Media Management, Event Management, Microsoft Office
 - **Soft Skills:** Time Management, Teamwork, Organization Skill, Leadership & Cross-Team Coordination
 
-<!---
-alvictor21/alvictor21 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-```[cite: 1]
 
-### Ringkasan yang Ditambahkan
-* **Skills Lengkap:** Memisahkan *tools* visual/desain/video, *digital marketing & office*, serta *soft skills* sesuai isi CV kamu[cite: 1].
-* **Interests & Collaboration:** Menggabungkan minat di bidang desain grafis, videografi, dan pengelolaan media sosial dengan ketertarikanmu pada pengembangan web dan pembelajaran basis data.
-* **Detail Pengalaman:** Menambahkan ringkasan peran tiap kepanitiaan dan organisasi agar profil GitHub lebih informatif[cite: 1].
-
-Apakah kamu ingin formatnya dibuat dalam bahasa Indonesia penuh atau ditambah *badge* ikon di bagian *skills*?
